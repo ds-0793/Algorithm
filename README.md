@@ -18,3 +18,8 @@
 ![postifix 결과](Homework/125.png)
 [Pebble Placement](Homework/sketch_261105c.pde)
 ![Pebble Placement 결과](Homework/1556.png)
+[bfsdfs](Homework/bfs__dfs.pde)
+![bfsdfs 결과](Homework/bfs_dfs.png)
+[Pebble Placement](Homework/kruskal__prim.pde)
+![Pebble Placement 결과](Homework/kruskal.png)
+
