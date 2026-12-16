@@ -12,6 +12,8 @@
 ![QuickSort 결과](Homework/QuickSort.png)
 [Heapsort](Homework/Heap_Sort.pde)
 ![Heapsort 결과](Homework/Heap.png)
+[BinarySearch](Homework/BinarySearchTree.pde)
+![BinarySearch 결과](Homework/BinarySearchTree.png)
 [postifix](Homework/postifix.pde)
 ![postifix 결과](Homework/125.png)
 [Pebble Placement](Homework/sketch_261105c.pde)
